@@ -1,1 +1,237 @@
 el poron
+
+🚀 SOCIAL MEDIA AUTOMATION + CLAUDE AI
+
+Plataforma inteligente de automação de redes sociais
+
+Versão: 1.0.0
+Status: Em desenvolvimento
+Inteligência Artificial: Claude AI (Anthropic)
+Categoria: Automação, Marketing Digital e Inteligência Artificial.
+
+---
+
+📌 1. SOBRE O PROJETO
+
+Este projeto tem como objetivo desenvolver um sistema inteligente de automação de redes sociais, utilizando inteligência artificial para planejar, produzir, organizar, publicar e analisar conteúdos digitais.
+
+A integração com Claude AI permite automatizar tarefas, interpretar informações, desenvolver estratégias de conteúdo e auxiliar na gestão de múltiplas plataformas.
+
+🎯 2. OBJETIVOS PRINCIPAIS
+
+- Automatizar publicações nas redes sociais.
+- Criar legendas utilizando inteligência artificial.
+- Gerar hashtags estratégicas.
+- Organizar calendários editoriais.
+- Automatizar respostas e interações, respeitando as regras das plataformas.
+- Analisar desempenho das publicações.
+- Identificar tendências e oportunidades.
+- Gerenciar múltiplas contas.
+- Produzir conteúdos para diferentes públicos.
+- Reduzir tarefas manuais e aumentar produtividade.
+
+🌐 3. REDES SOCIAIS INTEGRADAS
+
+Plataformas previstas para integração:
+
+Plataforma| Funcionalidade
+Instagram| Publicações, Reels e análise
+Facebook| Posts e gerenciamento
+TikTok| Organização e publicação compatível
+YouTube| Shorts e gerenciamento
+X (Twitter)| Publicações automatizadas
+Pinterest| Organização e distribuição de conteúdo
+Telegram| Mensagens e notificações
+
+A disponibilidade de cada funcionalidade depende das APIs e permissões oficiais de cada plataforma.
+
+🧠 4. INTEGRAÇÃO COM CLAUDE AI
+
+O Claude será utilizado como mecanismo de inteligência artificial do sistema.
+
+Responsabilidades:
+
+- Criar conteúdos originais.
+- Desenvolver estratégias de crescimento.
+- Analisar perfis e publicações.
+- Criar roteiros para vídeos.
+- Produzir descrições e legendas.
+- Identificar oportunidades de engajamento.
+- Sugerir melhorias de conteúdo.
+- Interpretar relatórios.
+- Executar tarefas por meio de ferramentas autorizadas.
+
+Fluxo de funcionamento:
+
+1. O sistema recebe uma solicitação.
+2. A automação organiza os dados.
+3. Claude interpreta as informações.
+4. A IA produz o conteúdo ou recomenda uma ação.
+5. O sistema valida a operação.
+6. A automação executa a tarefa autorizada.
+7. Os resultados são registrados.
+
+⚙️ 5. TECNOLOGIAS E FERRAMENTAS
+
+Tecnologias sugeridas:
+
+- Claude AI / Anthropic API
+- Python
+- JavaScript / Node.js
+- n8n
+- Make
+- APIs oficiais das redes sociais
+- Google Sheets
+- Banco de dados PostgreSQL
+- Webhooks
+- GitHub
+
+📂 6. ESTRUTURA DO PROJETO
+
+social-media-automation/
+│
+├── README.md
+├── .env.example
+├── requirements.txt
+│
+├── config/
+│   ├── settings.py
+│   └── platforms.json
+│
+├── integrations/
+│   ├── instagram.py
+│   ├── facebook.py
+│   ├── tiktok.py
+│   ├── youtube.py
+│   └── telegram.py
+│
+├── claude/
+│   ├── assistant.py
+│   ├── prompts.py
+│   └── content_generator.py
+│
+├── automations/
+│   ├── publishing.py
+│   ├── scheduling.py
+│   ├── analytics.py
+│   └── notifications.py
+│
+├── database/
+│   ├── models.py
+│   └── connection.py
+│
+├── logs/
+│
+└── main.py
+
+🔐 7. CONFIGURAÇÃO E SEGURANÇA
+
+As credenciais devem ser armazenadas em variáveis de ambiente.
+
+Exemplo de configuração:
+
+ANTHROPIC_API_KEY=
+INSTAGRAM_ACCESS_TOKEN=
+FACEBOOK_ACCESS_TOKEN=
+TIKTOK_ACCESS_TOKEN=
+YOUTUBE_API_KEY=
+DATABASE_URL=
+
+Regras obrigatórias:
+
+- Nunca publicar chaves de API no GitHub.
+- Não compartilhar tokens de acesso.
+- Utilizar autenticação segura.
+- Respeitar os limites das APIs.
+- Implementar registros de atividades.
+- Utilizar permissões mínimas necessárias.
+- Proteger dados pessoais dos usuários.
+
+🤖 8. AUTOMAÇÕES DISPONÍVEIS
+
+Automação| Descrição
+AI Content Creator| Criação de conteúdos
+Smart Scheduler| Agendamento inteligente
+Hashtag Generator| Geração de hashtags
+Social Analytics| Análise de desempenho
+Video Script AI| Criação de roteiros
+Trend Research| Pesquisa de tendências
+Auto Publisher| Publicação automatizada
+Performance Report| Relatórios de resultados
+
+📊 9. MONITORAMENTO
+
+O sistema deverá registrar:
+
+- Publicações realizadas.
+- Publicações programadas.
+- Erros de execução.
+- Taxa de engajamento.
+- Visualizações.
+- Curtidas e comentários.
+- Crescimento de seguidores.
+- Desempenho por plataforma.
+
+🛠️ 10. INSTALAÇÃO
+
+Clone o repositório:
+
+git clone URL_DO_REPOSITORIO
+
+Entre na pasta:
+
+cd social-media-automation
+
+Instale as dependências:
+
+pip install -r requirements.txt
+
+Configure as variáveis de ambiente utilizando o arquivo ".env.example".
+
+Execute o projeto:
+
+python main.py
+
+🧩 11. INSTRUÇÕES PARA CLAUDE
+
+Ao trabalhar neste projeto, Claude deverá:
+
+1. Ler este README antes de executar modificações.
+2. Entender a arquitetura existente.
+3. Preservar funcionalidades já implementadas.
+4. Evitar alterações desnecessárias.
+5. Priorizar integrações por APIs oficiais.
+6. Identificar erros antes de implementar soluções.
+7. Documentar novas funcionalidades.
+8. Não executar operações externas sem autorização quando exigida.
+9. Priorizar segurança e estabilidade.
+10. Manter o código organizado e escalável.
+
+Diretriz principal
+
+Claude deverá atuar como engenheiro de software especializado em automação, inteligência artificial, integração de APIs e marketing digital.
+
+🗺️ 12. ROADMAP
+
+- [ ] Criar estrutura inicial.
+- [ ] Integrar Claude AI.
+- [ ] Implementar geração automática de conteúdo.
+- [ ] Integrar Instagram.
+- [ ] Integrar Facebook.
+- [ ] Integrar TikTok.
+- [ ] Implementar agendamento.
+- [ ] Criar painel de controle.
+- [ ] Implementar relatórios inteligentes.
+- [ ] Desenvolver gerenciamento de múltiplas contas.
+- [ ] Implementar monitoramento automático.
+- [ ] Expandir integrações.
+
+📜 13. LICENÇA
+
+Projeto proprietário ou licença a definir.
+
+---
+
+SOCIAL MEDIA AUTOMATION + CLAUDE AI
+
+Automatizar processos. Inteligência para criar. Tecnologia para crescer.
